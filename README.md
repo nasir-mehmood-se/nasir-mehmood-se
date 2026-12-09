@@ -16,6 +16,9 @@ I'm building my skills in SQL, Python, data modelling, ETL/ELT, cloud data platf
 
 | Course | What it covers | Status |
 |---|---|---|
+| System understanding and business processes in Data Engineering | How data systems support the business | ✅ Completed |
+| The Data Engineer and their role in the company | Role, tasks, and career paths | ✅ Completed |
+| Business acumen (Affärsmannaskap) | Business skills | ✅ Completed |
 | SQL 1 (Basics) | Relational databases and queries, DataStaden project | ✅ Done / 🔄 In progress |
 | SQL 2 (Advanced) | Advanced SQL | 📅 Planned |
 | Database design and modelling | Data modelling, schema design | 📅 Planned |
@@ -23,9 +26,6 @@ I'm building my skills in SQL, Python, data modelling, ETL/ELT, cloud data platf
 | Data capture, migration and transformation (ETL/ELT) | Pipelines and data integration | 📅 Planned |
 | Data platforms and cloud solutions | Cloud data services | 📅 Planned |
 | DevOps | Automation, CI/CD, version control | 📅 Planned |
-| System understanding and business processes in Data Engineering | How data systems support the business | 📅 Planned |
-| The Data Engineer and their role in the company | Role, tasks, and career paths | 📅 Planned |
-| Business acumen (Affärsmannaskap) | Business skills | 📅 Planned |
 | LIA (internship) | Work placement at a data company | 📅 Starts Dec 2027 |
 | Thesis project (Examensarbete) | Final project | 📅 Planned |
 
