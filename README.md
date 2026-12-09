@@ -1,7 +1,7 @@
 # Hi, I'm Nasir Mehmood 👋
 
 Data Engineer student at **Nackademin** (graduating May 2028), with my internship (LIA) starting December 2027.
-I'm building my skills in data pipelines, data modelling, SQL, Python, and business intelligence, and I share what I learn along the way.
+I'm building my skills in SQL, Python, data modelling, ETL/ELT, cloud data platforms, and DevOps, and I share what I learn along the way.
 
 ## What I'm working on
 - 🗄️ **SQL**: database design and reporting in the DataStaden project
@@ -11,31 +11,35 @@ I'm building my skills in data pipelines, data modelling, SQL, Python, and busin
 - 🎤 **Data Engineer career research**: interviews with Data Engineers about their daily work, challenges, and career paths
 - 📝 **Power BI learning content**: notes and carousels on LinkedIn
 
-## 🎓 Education and courses
+## 🎓 Education
 **Data Engineer programme, Nackademin** (2026 – May 2028)
 
-| Course | Focus | Status |
+| Course | What it covers | Status |
 |---|---|---|
-| SQL 1 | Relational databases, queries, DataStaden project | ✅ Completed / In progress |
-| Power BI / BI | Requirements, data models, reports (Freddys BI-cycles) | ✅ Completed / In progress |
-| Python | [Python for data engineering, pandas] | 🔄 In progress |
-| Data modelling | [Dimensional modelling, star schema, normalization] | 🔄 In progress |
-| [Data warehousing / ETL] | [Pipelines, orchestration] | 📅 Planned |
-| [Cloud (Azure / AWS)] | [Cloud data services] | 📅 Planned |
-| [Big data / Spark] | [Distributed processing] | 📅 Planned |
+| SQL 1 (Basics) | Relational databases and queries, DataStaden project | ✅ Done / 🔄 In progress |
+| SQL 2 (Advanced) | Advanced SQL | 📅 Planned |
+| Database design and modelling | Data modelling, schema design | 📅 Planned |
+| Programming in Python | Python for data engineering | 📅 Planned |
+| Data capture, migration and transformation (ETL/ELT) | Pipelines and data integration | 📅 Planned |
+| Data platforms and cloud solutions | Cloud data services | 📅 Planned |
+| DevOps | Automation, CI/CD, version control | 📅 Planned |
+| System understanding and business processes in Data Engineering | How data systems support the business | 📅 Planned |
+| The Data Engineer and their role in the company | Role, tasks, and career paths | 📅 Planned |
+| Business acumen (Affärsmannaskap) | Business skills | 📅 Planned |
 | LIA (internship) | Work placement at a data company | 📅 Starts Dec 2027 |
+| Thesis project (Examensarbete) | Final project | 📅 Planned |
 
 ## Tech stack
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat&logo=powerbi&logoColor=black)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-[add: Azure, Spark, dbt, Airflow, only what you really use]
+[add only what you really use, e.g. Azure, Docker, Airflow]
 
 ## Featured projects
 - [**DataStaden**](link): SQL database and Power BI report
 - [**Freddys BI-cycles**](link): Power BI report built from requirements
-- [add a Python project and a data modelling project when ready]
+- [add Python, modelling, and ETL projects as you complete them]
 
 ## Connect
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nasir-mehmood-22401527)
